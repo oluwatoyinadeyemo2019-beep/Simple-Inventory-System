@@ -1,2 +1,16 @@
-# Simple-Inventory-System
-A simple inventory management system built with Python to manage products, update stock quantities, and track inventory records.
+# Simple Inventory System
+
+## Project Overview
+This project is a simple inventory management system built using Python.
+
+## Features
+- Add new products
+- Update stock quantity
+- Track inventory records
+
+## Tools Used
+- Python
+- Jupyter Notebook
+
+## Author
+Oluwatoyin Adeyemo
